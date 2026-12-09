@@ -1,0 +1,16 @@
+{
+  "name": "licensecheck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Licensecheck — 의존성 대장의 라이선스 식별자·누락·카피레프트 노출·알려진 충돌·용도 구분·버전 고정·저작권자 고지·중복을 여덟 신호로 판정하고 고지문 초안을 만드는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}
